@@ -48,21 +48,21 @@ Inside **HubSpot CRM**, the default sales environment was reconfigured to mirror
 ## 5. Simulated Pipeline Execution & Conversion Metrics
 Out of the 40 imported prospects, **20 prioritized accounts** (all 15 Tier 1 accounts + 5 high-potential Tier 2 accounts) were converted into active Deals, with detailed multi-channel activity logs (*Notes, Logged Emails, Discovery Calls, and Follow-up Tasks*) recorded across 10 key accounts.
 
-| Pipeline Stage | Deal Count | Tier Breakdown | Estimated ACV (IDR) |
+| Pipeline Stage | Deal Count | Tier Breakdown | Estimated ACV (USD) |
 | :--- | :---: | :--- | :---: |
-| **Target Identified** | 2 | 2 Tier 2 | IDR 36,000,000 |
-| **Outreach Started** | 4 | 2 Tier 1, 2 Tier 2 | IDR 78,000,000 |
-| **Engaged / Replied** | 4 | 3 Tier 1, 1 Tier 2 | IDR 94,000,000 |
-| **Discovery Call Booked** | 3 | 3 Tier 1 | IDR 79,000,000 |
-| **SQL - Handed Off to AE** | 4 | 4 Tier 1 | IDR 122,000,000 |
-| **Closed Won** | 1 | 1 Tier 1 | IDR 36,000,000 |
-| **Closed Lost** | 2 | 2 Tier 1 (`Using Competitor`, `No Budget`) | IDR 46,000,000 |
-| **Total Active Funnel** | **20** | **15 Tier 1 + 5 Tier 2** | **IDR 483,000,000** |
+| **Target Identified** | 2 | 2 Tier 2 | $2,400 |
+| **Outreach Started** | 4 | 2 Tier 1, 2 Tier 2 | $5,100 |
+| **Engaged / Replied** | 4 | 3 Tier 1, 1 Tier 2 | $6,300 |
+| **Discovery Call Booked** | 3 | 3 Tier 1 | $5,300 |
+| **SQL - Handed Off to AE** | 4 | 4 Tier 1 | $8,230 |
+| **Closed Won** | 1 | 1 Tier 1 | $2,400 |
+| **Closed Lost** | 2 | 2 Tier 1 (`Using Competitor`, `No Budget`) | $4,100 |
+| **Total Active Funnel** | **20** | **15 Tier 1 + 5 Tier 2** | **$33,830** |
 
 ### Visual Documentation
 * **Kanban Sales Pipeline View:**
   ![Deals Kanban Pipeline](assets/02-deals-kanban-pipeline.png)
-* **Account Activity Timeline & Task Execution:**
+* **Deal & Account Activity Timeline:**
   ![Contact Activity Timeline](assets/03-contact-activity-timeline.png)
 * **HubSpot Sales Reporting Dashboard:**
   ![Sales Reporting Dashboard](assets/04-sales-reporting-dashboard.png)
